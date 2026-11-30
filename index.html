@@ -98,6 +98,49 @@ details .prose p{font-size:15px}
 .rub a{flex:none;display:inline-flex;align-items:center;min-height:40px;padding:0 12px;border-radius:999px;color:#17181C;font-size:15px;font-weight:600;text-decoration:none;white-space:nowrap}
 .rub a:hover{background:#FFFFFF}.rub a[aria-current=page]{background:#17181C;color:#FAF8F3}
 @media (max-width:767px){.dd[open]{flex-basis:100%}.dd-menu{position:static;margin-top:8px;min-width:0}.rub-t{display:none}}
+/* === proposition accueil === */
+.hero2{background:var(--ink);color:var(--paper);padding:56px 0 64px}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:center}
+.hero2 .kicker{color:#7FD3CF}
+.hero2 h1{font-size:60px;line-height:1.02;letter-spacing:-.025em;margin:0 0 20px}
+.hero2 .lead{font-size:23px;line-height:1.4;margin:0 0 28px;max-width:600px;color:#D9D6CC}
+.hero2 .lead strong{color:var(--paper)}
+.proof{display:flex;gap:16px;align-items:center;max-width:560px;margin:0 0 32px;padding:16px 18px;border:1px solid #3A3B42;border-radius:14px;font-size:16px;line-height:1.45;color:#D9D6CC}
+.proof .big{flex:none;font-size:34px;font-weight:800;color:#7FD3CF;letter-spacing:-.02em}
+.hero2 .ctas{display:flex;gap:12px;flex-wrap:wrap}
+.btn-light{background:var(--paper);color:var(--ink);border-color:var(--paper)}.btn-light:hover{background:#fff}
+.btn-ghost{background:transparent;color:var(--paper);border-color:#7F7D75}.btn-ghost:hover{border-color:var(--paper)}
+.slogan{margin:32px 0 0;font-size:17px;font-weight:600;color:#A9A69D}.slogan .x{color:#7FD3CF}
+.hero-video{margin:0;justify-self:center;width:100%;max-width:300px}
+.hero-video .vplay,.hero-video iframe{position:relative;display:block;width:100%;aspect-ratio:9/16;border:0;padding:0;border-radius:20px;overflow:hidden;background:#2A2B31;cursor:pointer;box-shadow:0 24px 60px rgba(0,0,0,.45)}
+.hero-video .vplay img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
+.hero-video .vplay:hover img{transform:scale(1.03)}
+.hero-video .pl{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:76px;height:76px;border-radius:50%;background:var(--accent);display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 10px rgba(11,143,140,.3)}
+.hero-video .pl:after{content:"";border-left:24px solid #fff;border-top:15px solid transparent;border-bottom:15px solid transparent;margin-left:6px}
+.hero-video figcaption{text-align:center;margin-top:12px;font-size:15px;font-weight:600;color:#A9A69D}
+.qui-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:start}
+.qui-card{background:var(--surface);border:1px solid var(--border);border-radius:20px;padding:32px}
+.qui h2{font-size:30px}
+blockquote{margin:24px 0 8px;padding:0 0 0 20px;border-left:4px solid var(--accent);font-size:26px;line-height:1.25;font-weight:700;letter-spacing:-.01em}
+.trois{list-style:none;margin:0 0 8px;padding:0;display:grid;gap:12px}
+.trois li{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:16px 18px 16px 56px;position:relative;font-size:17px}
+.trois li:before{content:"✓";position:absolute;left:16px;top:14px;width:28px;height:28px;border-radius:50%;background:var(--accent-soft);color:var(--accent-text);font-weight:800;display:flex;align-items:center;justify-content:center}
+.plus{margin-top:16px}.plus summary{color:var(--accent-text)}.plus .prose p{font-size:17px}
+.band-soft{background:var(--accent-soft);border-top:0}
+.band-soft .fact{border:0}.band-soft .fact .n{font-size:40px;color:var(--accent-text)}
+.dark{background:var(--ink);color:var(--paper);border-top:0}
+.dark a:not(.btn){color:#7FD3CF}
+.aider-grid{display:grid;grid-template-columns:.7fr 1.3fr;gap:48px;align-items:center}
+.compteur{margin:0}
+.compteur .big{display:block;font-size:120px;line-height:1;font-weight:800;letter-spacing:-.04em;color:#7FD3CF}
+.compteur span:last-child{display:block;font-size:20px;font-weight:600;margin-top:8px;max-width:280px}
+.dark .btn-primary{background:var(--paper);color:var(--ink);border-color:var(--paper)}
+@media (max-width:900px){
+ .hero-grid,.qui-grid,.aider-grid{grid-template-columns:1fr;gap:32px}
+ .hero2{padding:36px 0 48px}.hero2 h1{font-size:40px}.hero2 .lead{font-size:19px}
+ .hero-video{max-width:240px}.compteur .big{font-size:88px}
+}
+@media (prefers-reduced-motion:reduce){.hero-video .vplay img{transition:none}}
 </style>
 </head>
 <body>
@@ -107,13 +150,20 @@ details .prose p{font-size:15px}
 <nav class="topnav" aria-label="Menu principal"><a href="/#demarche">La démarche</a><a href="/conventions.html">Les conventions</a><a href="/themes.html">Les thèmes</a><a href="/videos.html">Les vidéos</a><details class="dd"><summary>L'argent public</summary><div class="dd-menu"><a href="/finances.html">D'où il vient, où il va</a><a href="/evolution-2018-2026.html">Évolution 2018-2026</a><a href="/secu-deficit.html">La Sécu et le déficit</a><a href="/aides-entreprises.html">Aides aux entreprises</a><a href="/tva.html">Simulateur de TVA</a><a href="/ailleurs-argent-public.html">Ce qui marche ailleurs</a></div></details><a class="btn btn-primary" href="/#participer">Je participe</a></nav>
 </div></header>
 <main id="contenu">
-<div class="wrap hero">
-<p class="kicker">Citoyen candidat à l'élection présidentielle 2027</p>
-<div class="hero-id"><figure class="hero-logo"><img src="/logo-xe.svg" alt="Logo Une Autre Voix : les lettres x et e" width="132" height="132"></figure>
-<h1>Une autre voi<span class="x">x</span><br>pour construire une autre voi<span class="x">e</span>.</h1></div>
-<p>La politique appartient aux citoyens.<br>Ils doivent pouvoir décider, pas seulement voter.<br>Pourquoi voter pour quelqu'un afin qu'il décide à notre place&nbsp;?</p>
-<div class="ctas"><a class="btn btn-primary" href="#participer">Je donne mon avis</a><a class="btn btn-secondary" href="#demarche">Découvrir la démarche</a></div>
+<div class="hero2"><div class="wrap hero-grid">
+<div class="hero-txt">
+<p class="kicker">Citoyen candidat · Présidentielle 2027</p>
+<h1>Aucun candidat<br>ne vous convient&nbsp;?</h1>
+<p class="lead">Ne votez plus pour quelqu'un qui décidera à votre place.<br><strong>Votez pour que les citoyens décident.</strong></p>
+<p class="proof"><span class="big">1&nbsp;sur&nbsp;4</span><span>En 2022, plus d'un inscrit sur quatre n'a pas voté au 1<sup>er</sup> tour. Une Autre Voix donne un sens à ce refus.</span></p>
+<div class="ctas"><a class="btn btn-light" href="#parcours">Comment ça marche</a><a class="btn btn-ghost" href="#participer">Je donne mon avis</a></div>
+<p class="slogan">Une autre voi<span class="x">x</span> pour construire une autre voi<span class="x">e</span>.</p>
 </div>
+<figure class="hero-video">
+<button class="vplay" type="button" data-yt="n0tdnphbbHU" aria-label="Lire la vidéo : Et si on votait pour un système plutôt que pour une personne ? (1 min 30)"><img src="/videos/voter-pour-un-systeme.jpg" alt="" width="360" height="640"><span class="pl"></span></button>
+<figcaption>La démarche en 1 min 30</figcaption>
+</figure>
+</div></div>
 
 <style>
 #parcours{padding:56px 0;border-top:1px solid var(--border);background:linear-gradient(180deg,var(--paper),#F1EEE6)}
@@ -157,7 +207,7 @@ details .prose p{font-size:15px}
 @media (prefers-reduced-motion:reduce){.pc>li,.chute,.pc .bul,.pc .pop,.pc .chk{transition:none!important}}
 </style>
 <section id="parcours" aria-labelledby="pc-t"><div class="wrap">
-<h2 id="pc-t">Comment ça marche&nbsp;? De votre vote à la loi</h2>
+<h2 id="pc-t">De votre vote à la loi, en 5 étapes</h2>
 <p class="sub">Une Autre Voix n'est pas un programme de plus. C'est une autre façon de décider, en 5 étapes.</p>
 <ol class="pc" id="pc">
 <li><span class="quand">Aujourd'hui</span>
@@ -177,6 +227,7 @@ details .prose p{font-size:15px}
 <h3>Les décisions deviennent des lois</h3><p><strong>Le Parlement</strong> les met en forme et les vote, <strong>le Gouvernement</strong> les applique, <strong>le Président</strong> veille au respect de la Constitution.</p></li>
 </ol>
 <div class="pcbar"><button id="pcr" type="button">Revoir l'animation</button><span>Étape <b id="pcn">1</b> sur 5</span></div>
+<div class="ctas2" style="margin-top:20px"><a class="btn btn-primary" href="/conventions.html">Comprendre les conventions citoyennes</a><a class="btn btn-secondary" href="/themes.html">Voir les 19 thèmes</a></div>
 <div class="chute" id="pcc"><p>Vous ne votez plus pour quelqu'un qui décidera à votre place.<br><span>Vous votez pour décider vous-mêmes.</span></p><a class="btn btn-primary" href="#participer">Je donne mon avis</a></div>
 </div></section>
 <script>
@@ -193,35 +244,33 @@ L.forEach(function(l,j){l.addEventListener('click',function(){clearTimeout(T);sh
 </script>
 
 
-<section id="demarche"><div class="wrap cols">
-<div class="prose">
-<h2>Qui je suis</h2>
-<p>Je m'appelle Tristan. Depuis plus de 20 ans, je suis responsable qualité dans l'aéronautique.</p>
-<p>Mon métier : aider des équipes à identifier ensemble les vraies causes des problèmes, afin de les éradiquer.</p>
-<p>J'y ai appris une chose : la vraie cause, on ne la trouve jamais seul. On la trouve en réunissant ceux qui connaissent le sujet et ceux qui le vivent au quotidien.</p>
+<section id="demarche" class="qui"><div class="wrap qui-grid">
+<div class="qui-card">
+<p class="kicker">Qui je suis</p>
+<h2>Tristan, plus de 20 ans à chercher la vraie cause des problèmes</h2>
+<p>Responsable qualité dans l'aéronautique, j'aide des équipes à identifier ensemble les vraies causes des problèmes, afin de les éradiquer.</p>
+<blockquote>La vraie cause, on ne la trouve jamais seul.</blockquote>
+<p class="small">On la trouve en réunissant ceux qui connaissent le sujet et ceux qui le vivent au quotidien.</p>
 </div>
-<div class="prose">
-<h2>Ma démarche</h2>
+<div>
+<p class="kicker">Ma démarche</p>
+<h2>Je ne vous demande pas de décider à votre place</h2>
+<ul class="trois">
+<li><b>Je ne suis pas un homme politique.</b> Je ne cherche pas à faire carrière : j'ai déjà un métier.</li>
+<li><b>Ce ne sont pas mes idées qui décident.</b> Des citoyens tirés au sort, éclairés par des experts, débattent et tranchent.</li>
+<li><b>Des décisions au plus près du terrain.</b> Les élus les mettent en œuvre, à commencer par les maires.</li>
+</ul>
+<details class="plus"><summary>Lire ma démarche en entier</summary><div class="prose">
 <p>À chaque élection, nous sommes invités à choisir entre plusieurs courants politiques. Et lorsque aucun ne nous correspond, il reste le vote blanc, qui, même s'il est comptabilisé, n'est pas pris en compte dans les suffrages exprimés et ne change donc pas le résultat.</p>
 <p>Voter pour Une Autre Voix, c'est donner un sens à ce refus et ouvrir une autre voie : celle d'une démocratie dans laquelle les citoyens ne se contentent plus de choisir ceux qui décident, mais prennent eux-mêmes part aux décisions.</p>
 <p>Je ne suis pas un homme politique et je ne cherche pas à faire carrière : j'ai déjà un métier. Je ne prétends pas détenir les solutions à tous les problèmes. Mais je crois profondément à l'intelligence collective : des citoyens tirés au sort, représentatifs de la population, qui travaillent ensemble, éclairés par des experts, débattent et prennent des décisions. Et des élus chargés de les mettre en œuvre.</p>
 <p>Les maires nous montrent chaque jour combien la proximité et la connaissance du terrain sont essentielles. Il est temps de redonner toute leur place aux citoyens, de prendre les décisions au plus près des personnes concernées et de faire confiance à l'intelligence collective des Français.</p>
+</div></details>
 <p class="signature">Des décisions prises par les citoyens, au plus près des réalités du terrain.</p>
 </div>
 </div></section>
 
-<section id="comment"><div class="wrap">
-<h2>Comment décideront les citoyens</h2>
-<div class="prose"><p><strong>Ce sont les conventions citoyennes qui décident, pas moi.</strong> Voici comment.</p></div>
-<div class="steps">
-<div class="step"><div class="k">1</div><h3>Des citoyens tirés au sort</h3><p>Représentatifs de la population, de tous les âges, métiers et territoires. Ils sont éclairés par des experts de 14 disciplines, mais ce sont eux qui délibèrent et tranchent.</p></div>
-<div class="step"><div class="k">2</div><h3>Une première convention « mère »</h3><p>Elle redéfinit le fonctionnement démocratique : comment les décisions des conventions sont prises en compte, et comment une pétition (par exemple d'un million de signataires) déclenche une convention ou un référendum.</p></div>
-<div class="step"><div class="k">3</div><h3>Le Parlement vote, le Gouvernement applique</h3><p>Le Parlement met en forme et vote les lois issues des conventions. Le Gouvernement les applique avec les fonctionnaires. Le Président garantit le respect de la Constitution.</p></div>
-</div>
-<div class="ctas2"><a class="btn btn-primary" href="/conventions.html">Comprendre les conventions citoyennes</a><a class="btn btn-secondary" href="/themes.html">Voir les 19 thèmes</a></div>
-</div></section>
-
-<section id="argent-public"><div class="wrap">
+<section id="argent-public" class="band-soft"><div class="wrap">
 <h2>Comprendre l'argent public</h2>
 <div class="prose"><p>Pour décider ensemble, il faut d'abord savoir d'où vient l'argent public et où il va. J'ai rassemblé les chiffres officiels de l'État et des collectivités dans une carte simple à explorer.</p></div>
 <div class="facts3">
@@ -239,12 +288,15 @@ L.forEach(function(l,j){l.addEventListener('click',function(){clearTimeout(T);sh
 <p class="hint">Le formulaire ne s'affiche pas ? <a href="https://tally.so/r/aO4RyB" target="_blank" rel="noopener">Ouvrez-le dans un nouvel onglet</a>.</p></div>
 </div></section>
 
-<section id="aider"><div class="wrap">
+<section id="aider" class="dark"><div class="wrap aider-grid">
+<p class="compteur"><span class="big">500</span><span>parrainages d'élus à réunir avant le 12&nbsp;mars&nbsp;2027</span></p>
+<div>
 <h2>Je veux aider</h2>
-<div class="prose"><p><em>Une autre voi<span class="x" style="color:#0B8F8C;font-weight:700">x</span> pour construire une autre voi<span class="x" style="color:#0B8F8C;font-weight:700">e</span>.</em></p>
+<div class="prose">
 <p>Pour être candidat, il faut 500 parrainages d'élus avant le 12 mars 2027. Je suis seul, et je ne pourrai pas rencontrer 500 maires. Si vous avez quelques heures par mois, vous pouvez aller parler à ceux de votre secteur, ou simplement faire connaître la démarche autour de vous.</p>
 <p>Vous n'avez pas besoin d'être d'accord avec toutes mes idées : ce sont des pistes à débattre, et ce sont des citoyens tirés au sort qui décideront. Le but est de construire un système où les décisions reviennent à celles et ceux qui connaissent le terrain, à commencer par les maires.</p></div>
 <a class="btn btn-primary" href="https://tally.so/r/6DNALe" target="_blank" rel="noopener">Je propose mon aide</a>
+</div>
 </div></section>
 </main>
 
@@ -267,5 +319,6 @@ var d=document,w="https://tally.so/widgets/embed.js",v=function(){"undefined"!=t
 </script>
 <script data-goatcounter="https://uneautrevoix2027.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script>/* menu L'argent public */(function(){var p=location.pathname;document.querySelectorAll('.dd-menu a,.rub a').forEach(function(a){if(a.getAttribute('href')===p){a.setAttribute('aria-current','page');var r=a.closest('.rub .wrap');if(r)r.scrollLeft=a.offsetLeft-r.clientWidth/2+a.offsetWidth/2}});document.addEventListener('click',function(e){document.querySelectorAll('details.dd[open]').forEach(function(d){if(!d.contains(e.target))d.open=false})});document.addEventListener('keydown',function(e){if(e.key==='Escape')document.querySelectorAll('details.dd[open]').forEach(function(d){d.open=false})})})();</script>
+<script>document.querySelectorAll('.hero-video .vplay').forEach(function(b){b.addEventListener('click',function(){var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.yt+'?autoplay=1&rel=0';f.title=b.getAttribute('aria-label').replace('Lire la vidéo : ','');f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;b.replaceWith(f)})});</script>
 </body>
 </html>
